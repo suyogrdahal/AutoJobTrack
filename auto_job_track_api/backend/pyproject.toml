@@ -1,0 +1,10 @@
+[tool.poetry]
+name = "auto_job_track_api"
+version = "0.1.0"
+description = ""
+
+[tool.poetry.dependencies]
+python = "^3.11"
+fastapi = "*"
+uvicorn = {extras = ["standard"], version = "*"}
+motor = "*"
